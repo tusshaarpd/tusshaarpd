@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Tushar%20Prasad&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Product%20Leader%20%C2%B7%20Agentic%20AI%20%C2%B7%20Author%20%C2%B7%20AI%20Educator&descAlignY=56&descSize=18" alt="Tushar Prasad - AI Product Leader, Agentic AI, Author, AI Educator" />
 
-<a href="https://github.com/tusshaarpd"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=AI+Product+Leader+%7C+LLMs+%C2%B7+AI+Agents+%C2%B7+RAG;Author+of+%22From+Tokens+to+Platforms%22+(537+pages);I+turn+AI+hype+into+products+that+move+metrics;Teaching+AI+simply+on+YouTube+%F0%9F%8E%AC;Shipping+agentic+automations+with+Claude+%F0%9F%A4%96" alt="AI Product Leader, Author, AI educator, building agentic automations" /></a>
+<a href="https://github.com/tusshaarpd"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=AI+Product+Leader+%7C+LLMs+%C2%B7+AI+Agents+%C2%B7+RAG;Author+of+%22From+Tokens+to+Platforms%22+(537+pages);I+turn+AI+hype+into+products+that+move+metrics;Teaching+AI+simply+on+YouTube+%F0%9F%8E%AC;Shipping+agentic+automations+with+Claude+%F0%9F%A4%96;I+redesign+workflows+AI-first,+humans+own+judgment" alt="AI Product Leader, Author, AI educator, building agentic automations" /></a>
 
 <br/>
 
@@ -101,6 +101,30 @@ Made with my own [AI video pipeline](https://github.com/tusshaarpd/ai-automation
 </td>
 </tr>
 </table>
+
+---
+
+## 🔁 Workflow reimagination, AI first
+
+**I don't add AI to workflows. I redesign them.** Most teams bolt a model onto an old process, so the queues,
+handoffs and rework stay. I start from the outcome the user needs, strip out inherited handoffs, and rebuild
+the journey so **agents run the routine work and people own the judgment calls**.
+
+| 1. Deconstruct | 2. Reimagine | 3. Prototype | 4. Scale | 5. Measure |
+|---|---|---|---|---|
+| Map every step, handoff and wait. Keep the real decision points. | Redraw the journey from a blank page. Decide what agents run and where a human judges. | A working agent flow in days, not a slide. Proven on real cases. | Harden it with engineering and ops. Add governance. Drive adoption. | Cycle time, touchless rate, AI quality, human override rate. |
+
+**Example: document verification at HireRight.** Before: upload → queue → manual check → second review → rework.
+After: upload → vision LLM verifies → confidence check → auto-clear or human review.
+**95% accuracy** (LLaMA 3.2 Vision + LoRA) and **80% faster turnaround**.
+
+**My own delivery squad:** idea → requirements agent → developer agent → QA agent → **my approval** → deploy agent,
+with a PM agent tracking epics and stories. Every flow I build has a human checkpoint and an audit trail.
+
+[![View the playbook](https://img.shields.io/badge/📄_Playbook-10_slides_(PDF)-00A862?style=flat-square)](workflow-reimagination/Tushar-Prasad-Workflow-Reimagination.pdf)
+[![Interactive page](https://img.shields.io/badge/🌐_Interactive-Workflow_page-0B0B10?style=flat-square)](https://raw.githack.com/tusshaarpd/tusshaarpd/main/workflow-reimagination/index.html)
+
+`Journey mapping` `Service blueprints` `Agentic workflows` `Human in the loop` `KPI frameworks` `Change adoption`
 
 ---
 
@@ -279,7 +303,7 @@ edit and a separate, predictable renderer produces it, so the two jobs are kept 
 
 🏢 **UPL** &nbsp;·&nbsp; 📍 Bengaluru, India
 
-<sub>AI Product Leader · AI Product Manager · Head of AI Product · Generative AI · LLM Products · AI Agents · Agentic AI · RAG · LLM Evaluation · AI Governance · Responsible AI · Enterprise AI · B2B SaaS · Claude · OpenAI · LangChain · CrewAI · AI Educator · AI Author · AI YouTube</sub>
+<sub>AI Product Leader · AI Product Manager · Head of AI Product · Generative AI · LLM Products · AI Agents · Agentic AI · AI Workflow Redesign · Process Reimagination · RAG · LLM Evaluation · AI Governance · Responsible AI · Enterprise AI · B2B SaaS · Claude · OpenAI · LangChain · CrewAI · AI Educator · AI Author · AI YouTube</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="" />
 

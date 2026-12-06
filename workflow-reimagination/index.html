@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflow Reimagination Section</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident operator, plain words, proof over adjectives
+   IDEA: a service blueprint, lanes and handoffs, redrawn with agents
+   PICTURE: a live agent assembly line with a human approval gate
+   COLOUR and TYPE: white, ink, signal green band; Space Grotesk + Inter
+   LAYOUT: full width bands, blueprint lanes, cards in ruled rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f5ee);--mute:light-dark(#4a4f57,#a3b8ac);--g:#00a862;--g2:light-dark(#00804b,#3ddc97);--mist:light-dark(#eafaf2,#0d2419);--line:light-dark(#d9e6df,#1e3a2c);--card:light-dark(#ffffff,#0a1b13);--warn:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;line-height:1.25}
+p{margin:0}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.lede{color:var(--mute);max-width:62ch;margin-top:12px;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--g);color:#04140b}
+.hero h1{font-size:clamp(34px,5vw,54px);max-width:18ch}
+.hero .lede{color:#063b22;font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{background:#ffffffcc;color:#063b22;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+.line{margin-top:34px;background:#04140b;color:#e9f5ee;border-radius:18px;padding:clamp(16px,3vw,28px)}
+.pm{border:1.5px dashed #3ddc97;border-radius:12px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.pm b{font-family:"Space Grotesk";font-size:17px;color:#3ddc97}
+.pm small{color:#a3b8ac;font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:14px;align-items:stretch}
+.node{background:#0d2419;border:1px solid #1e3a2c;border-radius:12px;padding:12px;position:relative;animation:lit 7s infinite}
+.node .k{font-size:13px;color:#a3b8ac}.node .n{font-family:"Space Grotesk";font-weight:600;font-size:16px;margin:2px 0 6px}
+.node .o{font-size:13px;color:#cfe3d7;line-height:1.4}
+.node.gate{background:#3a1d0b;border-color:#fb923c}.node.gate .n{color:#fb923c}
+.node:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:2px;background:#3ddc97}
+@keyframes lit{0%,8%{box-shadow:0 0 0 0 #3ddc9700}4%{box-shadow:0 0 0 3px #3ddc97}}
+.node:nth-child(2){animation-delay:1s}.node:nth-child(3){animation-delay:2s}.node:nth-child(4){animation-delay:3s}.node:nth-child(5){animation-delay:4s}.node:nth-child(6){animation-delay:5s}.node:nth-child(7){animation-delay:6s}
+.cap{font-size:13px;color:#a3b8ac;margin-top:12px}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.node::after{display:none}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="workflows"><div class="wrap">
+  <h1>I redesign workflows from first principles, then hand the repeatable parts to agents.</h1>
+  <p class="lede">Most teams bolt AI onto old processes and get small gains. I start from the outcome the user needs, strip out inherited handoffs, and rebuild the journey so agents run the routine work while people own the judgment calls.</p>
+  <div class="tags"><span>Journey mapping</span><span>Service blueprints</span><span>Agentic workflows</span><span>Human in the loop</span><span>KPI frameworks</span><span>Change adoption</span></div>
+
+  <div class="line" aria-label="Agent squad pipeline">
+    <div class="pm"><b>PM agent</b><small>Owns the backlog, writes epics and user stories, tracks status, escalates blockers to me</small></div>
+    <div class="flow">
+      <div class="node"><div class="k">Input</div><div class="n">Idea</div><div class="o">A one line requirement in plain language</div></div>
+      <div class="node"><div class="k">Agent 1</div><div class="n">Requirements</div><div class="o">Clarifies scope, writes acceptance criteria</div></div>
+      <div class="node"><div class="k">Agent 2</div><div class="n">Developer</div><div class="o">Plans and writes the code against each story</div></div>
+      <div class="node"><div class="k">Agent 3</div><div class="n">QA</div><div class="o">Writes tests, runs them, sends failures back</div></div>
+      <div class="node gate"><div class="k">Human gate</div><div class="n">My approval</div><div class="o">I review before anything ships</div></div>
+      <div class="node"><div class="k">Agent 4</div><div class="n">Deploy</div><div class="o">Builds, releases, logs the change</div></div>
+      <div class="node"><div class="k">Output</div><div class="n">Live product</div><div class="o">Idea to delivery, fully traceable</div></div>
+    </div>
+    <p class="cap">My software delivery squad: five agents that take a requirement from idea to deployed product, with a project manager agent overseeing the whole run.</p>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:28px;border-top:2px solid var(--ink)}
+.step{padding:18px 16px 4px 0;border-right:1px solid var(--line)}.step:last-child{border-right:0}
+.step+.step{padding-left:16px}
+.step h3{color:var(--g2)}.step p{color:var(--mute);font-size:15px;margin-top:8px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.step,.step+.step{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>How I reimagine a workflow</h2>
+  <p class="lede">The same five moves, whether the workflow is document verification at enterprise scale or my own job search.</p>
+  <div class="steps">
+    <div class="step"><h3>Deconstruct</h3><p>Map every step, handoff and wait. Separate the real decision points from habits the process inherited.</p></div>
+    <div class="step"><h3>Reimagine</h3><p>Redraw the journey from a blank page around the outcome. Decide what runs autonomously and where a human must judge.</p></div>
+    <div class="step"><h3>Prototype</h3><p>Build a working agent flow in days with frontier models, not a slide. Test it on real cases to prove feasibility.</p></div>
+    <div class="step"><h3>Scale</h3><p>Partner with engineering, product and operations to harden it, add governance, and drive adoption.</p></div>
+    <div class="step"><h3>Measure</h3><p>Track cycle time, touchless rate, AI quality and human override rate, then tune the boundary.</p></div>
+  </div>
+</div></section>
+
+<style>
+.bp{background:var(--mist)}
+.lane{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.lane .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.lane .h b{font-family:"Space Grotesk";font-size:18px}.lane .h span{font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.chip{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;background:var(--bg)}
+.chip.f{border-color:var(--warn);color:var(--warn)}
+.chip.a{background:var(--g);border-color:var(--g);color:#04140b;font-weight:500}
+.chip.h{border:1.5px dashed var(--warn)}
+.ar{color:var(--mute);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.kpi{padding:16px 16px 0 0}.kpi+.kpi{padding-left:16px;border-left:1px solid var(--line)}
+.kpi .v{font-family:"Space Grotesk";font-weight:700;font-size:clamp(30px,4vw,44px);color:var(--g2);white-space:nowrap}
+.kpi .l{font-size:14px;color:var(--mute)}
+@media(max-width:600px){.kpis{grid-template-columns:minmax(0,1fr)}.kpi+.kpi{border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band bp"><div class="wrap">
+  <h2>Case study: document verification, rebuilt AI first</h2>
+  <p class="lede">At HireRight, background checks depended on people reading and matching documents by hand. I redesigned the journey around one question: is this document valid? Then I let a fine tuned vision model answer it, with people handling the cases it is unsure about.</p>
+  <div class="lane"><div class="h"><b>Before</b><span>Case based, reactive, many handoffs</span></div>
+    <div class="chips"><span class="chip">Document uploaded</span><span class="ar">→</span><span class="chip f">Waits in queue</span><span class="ar">→</span><span class="chip">Manual read and match</span><span class="ar">→</span><span class="chip f">Second reviewer</span><span class="ar">→</span><span class="chip f">Rework loop</span><span class="ar">→</span><span class="chip">Decision</span></div></div>
+  <div class="lane"><div class="h"><b>After</b><span>AI first, human judgment where it counts</span></div>
+    <div class="chips"><span class="chip">Document uploaded</span><span class="ar">→</span><span class="chip a">Vision LLM extracts and verifies</span><span class="ar">→</span><span class="chip a">Confidence check</span><span class="ar">→</span><span class="chip">Auto clear</span><span class="ar">or</span><span class="chip h">Human review</span><span class="ar">→</span><span class="chip">Decision</span></div></div>
+  <div class="kpis">
+    <div class="kpi"><div class="v">95%</div><div class="l">Verification accuracy with LLaMA 3.2 Vision and LoRA fine tuning</div></div>
+    <div class="kpi"><div class="v">80%</div><div class="l">Faster turnaround time</div></div>
+    <div class="kpi"><div class="v">~$300K</div><div class="l">Saved every year</div></div>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:26px}
+.card{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card);display:flex;flex-direction:column;gap:10px}
+.card p{color:var(--mute);font-size:15px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.mini span{background:var(--mist);border-radius:8px;padding:4px 8px}
+.mini span.h{background:transparent;border:1.5px dashed var(--warn);color:var(--warn)}
+.mini i{font-style:normal;color:var(--mute)}
+.stack{font-size:13px;color:var(--g2);font-weight:500}
+</style>
+<section class="band"><div class="wrap">
+  <h2>My automation lab</h2>
+  <p class="lede">I run my own work the way I would redesign a company's. Every repetitive workflow in my life gets deconstructed, rebuilt as an agent flow, and kept under human control.</p>
+  <div class="grid" id="lab"></div>
+</div></section>
+
+<section class="band bp"><div class="wrap">
+  <h2>Enterprise workflows I have redesigned</h2>
+  <p class="lede">From manual, case based operations to proactive, self serve journeys.</p>
+  <div class="grid" id="ent"></div>
+</div></section>
+
+<style>
+.mt{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+.mt th{text-align:left;font-family:"Space Grotesk";font-weight:600;border-bottom:2px solid var(--ink);padding:10px 12px 10px 0}
+.mt td{border-bottom:1px solid var(--line);padding:12px 12px 12px 0;vertical-align:top}
+.mt td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:500}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>How I measure whether a redesign worked</h2>
+  <p class="lede">Every workflow I ship comes with a scorecard, so the boundary between agent and human is tuned with evidence, not opinion.</p>
+  <table class="mt stack"><thead><tr><th>Lens</th><th>What I track</th><th>Why it matters</th></tr></thead><tbody id="kp"></tbody></table>
+</div></section>
+
+<style>
+.cta{background:#04140b;color:#e9f5ee}
+.cta .lede{color:#a3b8ac}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btns a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none;color:#04140b;background:#3ddc97}
+.btns a.s{background:transparent;color:#e9f5ee;border:1px solid #3ddc97}
+.btns a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+<section class="band cta"><div class="wrap">
+  <h2>Have a workflow that should run itself?</h2>
+  <p class="lede">I take messy, multi step operations and turn them into AI first journeys with clear human checkpoints and measurable impact.</p>
+  <div class="btns"><a href="https://github.com/tusshaarpd">See the agents on GitHub</a><a class="s" href="https://www.linkedin.com/">Talk to me on LinkedIn</a></div>
+</div></section>
+
+<script>
+{
+const lab=[
+ {t:"Software delivery squad",d:"Five agents take a one line idea to a deployed product. The PM agent writes epics and user stories and tracks every task; I approve before release.",f:["Idea","Requirements","Dev","QA","!Approve","Deploy"],s:"Multi agent orchestration, MCP, Claude"},
+ {t:"Job application pipeline",d:"Finds roles that match my profile, scores the fit, tailors the pitch and resume to each job description, and logs every application.",f:["Find roles","Score fit","Tailor pitch","!Review","Apply","Track"],s:"LLM scoring, web automation"},
+ {t:"YouTube content engine",d:"Turns a topic into a script, voice over, visuals and an upload ready package for my motivation channel.",f:["Topic","Script","Voice","Visuals","!Review","Publish"],s:"LLM writing, TTS, video tooling"},
+ {t:"Outreach assistant",d:"Researches each hiring manager or prospect and drafts a personal DM grounded in their posts and role.",f:["Prospect","Research","Draft DM","!Approve","Send","Follow up"],s:"Research agent, personalization"},
+ {t:"Stock screener",d:"Screens the market every day on my own rules, summarizes the shortlist with reasons, and flags changes since yesterday.",f:["Market data","Rule filters","AI summary","Daily brief"],s:"Python, data pipelines, LLM summaries"},
+ {t:"Personal voice assistant",d:"A local first voice assistant with persistent memory and hybrid retrieval, built for answers in about a second.",f:["Speak","Retrieve memory","Reason","Respond"],s:"fastembed, sqlite vec, voice stack"}
+];
+const ent=[
+ {t:"Pulse360: analytics without the report queue",d:"Leaders used to request reports and wait. Now they ask questions by voice and get governed answers from enterprise data, with row level security per user.",f:["Ask by voice","Agent routes query","Governed data","Answer"],s:"UPL AI CoE · Databricks Genie, LiteLLM, Azure"},
+ {t:"Enterprise RAG assistant",d:"Moved repetitive support questions from human agents to a grounded assistant, freeing people for complex cases. 30% CSAT lift and $2M+ saved.",f:["Question","Retrieve policy","Grounded answer","!Escalate if unsure"],s:"HireRight · RAG, Cognigy"},
+ {t:"Compliance data platform",d:"Replaced manual court record lookups across 2,600+ US jurisdictions with a platform serving 60K+ requests a day, with anomaly detection catching bad data early.",f:["Request","Scrape","Anomaly check","!Review flags","Deliver"],s:"HireRight · Isolation Forest, orchestration"},
+ {t:"Operations automation framework",d:"Retired spreadsheet driven professional services workflows in favour of an API driven framework with a guided data import experience.",f:["Upload","Validate","Map via API","Load"],s:"HireRight · Flatfile, APIs"}
+];
+const kp=[
+ ["Speed","Cycle time, wait time between steps, handoffs removed","Shows the real friction the redesign took out"],
+ ["Automation","Touchless rate, share of cases that need a human","Shows how much routine work agents now carry"],
+ ["AI quality","Accuracy, groundedness, error and hallucination rate on a test set","Keeps automation trustworthy as volume grows"],
+ ["Governance","Human override rate, audit trail coverage, policy breaches","Proves people stay in control of judgment calls"],
+ ["Outcome","Cost saved, CSAT or employee experience score, adoption","Ties the workflow to business results"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const flow=f=>f.map(x=>x[0]=="!"?`<span class="h">${esc(x.slice(1))}</span>`:`<span>${esc(x)}</span>`).join('<i>→</i>');
+const card=c=>`<div class="card"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="mini">${flow(c.f)}</div><div class="stack">${esc(c.s)}</div></div>`;
+document.getElementById('lab').innerHTML=lab.map(card).join('');
+document.getElementById('ent').innerHTML=ent.map(card).join('');
+document.getElementById('kp').innerHTML=kp.map(r=>`<tr>${r.map((v,i)=>`<td data-l="${['Lens','What I track','Why it matters'][i]}">${esc(v)}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>
