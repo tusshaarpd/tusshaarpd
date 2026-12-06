@@ -27,8 +27,8 @@
 
 I'm an **AI product leader** at **UPL**, building **enterprise generative AI products**: LLM applications,
 AI agents, RAG systems and AI governance. Before UPL, my work at **HireRight** included multimodal LLM document verification,
-GenAI assistants covering **4,000+ courts across 2,600 U.S. jurisdictions**, and automation that saves
-**$125K+ a year**.
+a compliance platform covering **4,000+ courts across 2,600 U.S. jurisdictions**, and a business case
+that replaced a vendor process, saving **$125K a year**.
 
 I work where **product strategy, LLM engineering and responsible AI** meet. I write PRDs that engineers
 trust, make the prioritization calls the business needs, and govern AI so it is safe to ship.
@@ -44,11 +44,11 @@ can run.
 
 <div align="center">
 
-| 💰 **$125K+** | ⏱️ **80%** | 🎯 **95%** | 🏛️ **4,000+** |
+| 💰 **$125K** | ⏱️ **80%** | 🎯 **95%** | 🏛️ **4,000+** |
 |:---:|:---:|:---:|:---:|
-| Annual savings from a multimodal LLM | Faster document verification (TAT) | Accuracy on AI-powered KYC | Courts covered by the scraper platform |
+| Annual savings from replacing a vendor process | Faster document verification (TAT) | Accuracy on AI-powered KYC | Courts covered by the scraper platform |
 | 🤖 **5 FTEs** | 📈 **30%** | ⚡ **20%** | 🗓️ **8.5+ yrs** |
-| Workload automated by a GenAI chatbot | CSAT improvement | Faster response time | B2B SaaS · ML · data platforms |
+| Redeployed by AI document verification | CSAT improvement | Faster response time | B2B SaaS · ML · data platforms |
 
 </div>
 
@@ -116,7 +116,7 @@ the journey so **agents run the routine work and people own the judgment calls**
 
 **Example: document verification at HireRight.** Before: upload → queue → manual check → second review → rework.
 After: upload → vision LLM verifies → confidence check → auto-clear or human review.
-**95% accuracy** (LLaMA 3.2 Vision + LoRA) and **80% faster turnaround**.
+**95% accuracy** (LLaMA 3.2 Vision + LoRA), **~80% faster turnaround** and **5 FTEs redeployed**.
 
 **My own delivery squad:** idea → requirements agent → developer agent → QA agent → **my approval** → deploy agent,
 with a PM agent tracking epics and stories. Every flow I build has a human checkpoint and an audit trail.
