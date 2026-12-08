@@ -94,6 +94,7 @@ Made with my own [AI video pipeline](https://github.com/tusshaarpd/ai-automation
 <td width="50%" valign="top">
 
 ### 🧩 Open-source for the community
+- **[AI agent armies](#-ai-agent-armies-expert-teams-as-claude-code-plugins)**: consulting, finance, process re-engineering, audit and SDLC teams of AI specialists, each a Claude Code plugin
 - **[Claude Code skills](https://github.com/tusshaarpd/skills)**: a 16-skill PM/TPM interview coach for MAANG companies, plus Minimalist Entrepreneur skills
 - **[Framework Arena](https://github.com/tusshaarpd/RAG-frameworks)**: one RAG task run side by side in raw Python, LangChain, LlamaIndex, LangGraph and CrewAI
 - **[LLM Learning Hub](https://github.com/tusshaarpd/llms)**: 27 agents, 11 RAG patterns, fine-tuning and evaluation
@@ -125,6 +126,28 @@ with a PM agent tracking epics and stories. Every flow I build has a human check
 [![Interactive page](https://img.shields.io/badge/🌐_Interactive-Workflow_page-0B0B10?style=flat-square)](https://raw.githack.com/tusshaarpd/tusshaarpd/main/workflow-reimagination/index.html)
 
 `Journey mapping` `Service blueprints` `Agentic workflows` `Human in the loop` `KPI frameworks` `Change adoption`
+
+---
+
+## 🪖 AI agent armies: expert teams as Claude Code plugins
+
+Five open-source **teams of AI specialists**, each role written as a 30-year expert, that take a business
+problem from question to a finished deliverable: a report, a working model and an **executive PowerPoint
+deck**. Every army has human approval gates, evidence-only rules, read-only access to company data, a
+validator, and a **playbook on how an organisation gets real value from it**.
+
+| Army | The team | What you get | Run it |
+|---|---|---|---|
+| 🧭 **[Consulting](https://github.com/tusshaarpd/consulting-agent-army)** | Researcher · partner-level consultant · finance expert · deck builder · partner review | First-principles diagnosis, issue tree, competitor and case-study research, P&L and unit economics (CM1/CM2/CM3, EBITDA bridges), recommendation, board-ready deck | `/consult` |
+| 💰 **[Finance](https://github.com/tusshaarpd/finance-agent-army)** | Controller · FP&A · treasury · cost and profitability · investment analyst · CFO review | Close review with full journal screening, variance and rolling forecast, 13-week cash and working-capital release, savings, business cases, board pack | `/finance` |
+| 🔁 **[Process Re-engineering](https://github.com/tusshaarpd/process-reengineering-army)** | Process discovery and mining · Lean Six Sigma analyst · redesigner · automation architect · change lead · review | Process mining from event logs, root causes, clean-sheet to-be process, automation and AI plan with human-in-the-loop, pilot, business case | `/reengineer` |
+| 🔎 **[Audit](https://github.com/tusshaarpd/audit-agent-army)** | Audit planner · controls tester · audit analytics · IT auditor · fraud examiner · reporter | Risk and control matrix, controls testing, 100%-population analytics, ITGC and SoD review, five-C findings, audit-committee deck | `/audit` |
+| 🛠️ **[SDLC](https://github.com/tusshaarpd/sdlc-agent-army)** | PM · architect · data engineer · project manager · developer · QA · DevOps · security | PRD, architecture sized for 10x, data model, delivery plan, tested code, CI/CD, pentest and monitoring | `/sdlc` |
+
+**How they work together:** audit finds the control gaps → process re-engineering redesigns the process →
+finance sizes and tracks the value → consulting sets the strategy → SDLC builds the software.
+
+`Multi-agent systems` `Claude Code plugins` `Human in the loop` `Process mining` `Financial modelling` `python-pptx`
 
 ---
 
